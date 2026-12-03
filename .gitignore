@@ -3,4 +3,5 @@ __pycache__/
 .DS_Store
 out
 website/
-docs-minimind/.venv/
+docs-minimind/
+.venv/
